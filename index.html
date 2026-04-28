@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Préstamos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Gestión de Préstamos</h1>
+
+    <form id="formPrestamo">
+        <input type="hidden" id="indiceEditar">
+
+        <label>Nombre del alumno:</label>
+        <input type="text" id="nombreAlumno" required>
+
+        <label>Material:</label>
+        <select id="material">
+            <option value="Cargador">Cargador</option>
+            <option value="Ratón">Ratón</option>
+            <option value="Portátil">Portátil</option>
+            <option value="Otros">Otros</option>
+        </select>
+
+        <label>Turno:</label>
+        <input type="radio" name="turno" value="Mañana" checked> Mañana
+        <input type="radio" name="turno" value="Tarde"> Tarde
+
+        <label>
+            <input type="checkbox" id="devuelto"> Devuelto
+        </label>
+
+        <button type="submit">Guardar préstamo</button>
+    </form>
+
+    <h2>Lista de préstamos</h2>
+    <div id="listaPrestamos"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
